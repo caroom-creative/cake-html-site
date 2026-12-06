@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 上載到 Vercel 並綁定自訂網域後，請將 https://your-domain.com 更換為你的實際網址
+Sitemap: https://your-domain.com/sitemap.xml
